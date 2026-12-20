@@ -1,0 +1,33 @@
+{
+ "slug": "verified-specification-as-code",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "VS-01",
+   "lre": "the product specification is the last manual reconciliation loop",
+   "para": 0
+  },
+  {
+   "id": "VS-02",
+   "lre": "a formal specification surfaces each broken proof obligation",
+   "para": 3
+  },
+  {
+   "id": "VS-03",
+   "lre": "a human classifies each broken obligation",
+   "para": 3
+  },
+  {
+   "id": "VS-04",
+   "lre": "a change request has a blast radius",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "VS-O1",
+   "text": "infrastructure as Code did not make servers interesting",
+   "para": 33
+  }
+ ]
+}

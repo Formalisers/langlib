@@ -1,0 +1,43 @@
+{
+ "slug": "how-high-can-you-build-in-mud",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "MUD-01",
+   "lre": "mud lacks a datasheet",
+   "para": 2
+  },
+  {
+   "id": "MUD-02",
+   "lre": "steel has a datasheet",
+   "para": 2
+  },
+  {
+   "id": "MUD-03",
+   "lre": "a tall building needs a calculated limit",
+   "para": 2
+  },
+  {
+   "id": "MUD-04",
+   "lre": "an engineer builds below the calculated limit",
+   "para": 3
+  },
+  {
+   "id": "MUD-05",
+   "lre": "care is a linear instrument",
+   "para": 20
+  },
+  {
+   "id": "MUD-06",
+   "lre": "satisfiable requirements do not prove a correct build",
+   "para": 46
+  }
+ ],
+ "originals": [
+  {
+   "id": "MUD-O1",
+   "text": "so this is not an argument against mud",
+   "para": 1
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "alignment-margin",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "AM-01",
+   "lre": "alignment margin is the largest perturbation which preserves each alignment property",
+   "para": 2
+  },
+  {
+   "id": "AM-02",
+   "lre": "alignment margin measures a degree of robustness",
+   "para": 1
+  },
+  {
+   "id": "AM-03",
+   "lre": "a control engineer measures phase margin",
+   "para": 2
+  },
+  {
+   "id": "AM-04",
+   "lre": "alignment margin does not solve alignment",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "AM-O1",
+   "text": "the claim is not that alignment margin solves alignment",
+   "para": 3
+  }
+ ]
+}

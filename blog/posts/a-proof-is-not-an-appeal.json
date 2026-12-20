@@ -1,0 +1,43 @@
+{
+ "slug": "a-proof-is-not-an-appeal",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "PA-01",
+   "lre": "a party should earn the presumption of a working computer",
+   "para": 1
+  },
+  {
+   "id": "PA-02",
+   "lre": "a proof is relative to a specification",
+   "para": 1
+  },
+  {
+   "id": "PA-03",
+   "lre": "a proof does not give an appeal",
+   "para": 1
+  },
+  {
+   "id": "PA-04",
+   "lre": "a person harmed by the specification loses each contest about the run",
+   "para": 1
+  },
+  {
+   "id": "PA-05",
+   "lre": "the other side must receive the anchored record",
+   "para": 1
+  },
+  {
+   "id": "PA-06",
+   "lre": "a person who challenges a rule needs a forum for the rule",
+   "para": 61
+  }
+ ],
+ "originals": [
+  {
+   "id": "PA-O1",
+   "text": "the second half does not wait on any of that",
+   "para": 61
+  }
+ ]
+}

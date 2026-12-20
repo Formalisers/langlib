@@ -1,0 +1,34 @@
+{
+ "slug": "systemic-coping-syndrome",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "SC-01",
+   "lre": "coping displaces correction",
+   "para": 1
+  },
+  {
+   "id": "SC-02",
+   "lre": "a coping practice reproduces the dysfunction",
+   "para": 1
+  },
+  {
+   "id": "SC-03",
+   "lre": "a coping organisation loses the compounding capacity",
+   "para": 37,
+   "drafted": "a coping organisation loses the capacity to compound"
+  },
+  {
+   "id": "SC-04",
+   "lre": "a person can learn agency",
+   "para": 73
+  }
+ ],
+ "originals": [
+  {
+   "id": "SC-O1",
+   "text": "the good news in Maier and Seligman s reversal is that agency can be learned",
+   "para": 73
+  }
+ ]
+}

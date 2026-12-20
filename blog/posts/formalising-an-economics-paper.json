@@ -1,0 +1,33 @@
+{
+ "slug": "formalising-an-economics-paper",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "EC-01",
+   "lre": "average wages rise in each scenario of the model",
+   "para": 3
+  },
+  {
+   "id": "EC-02",
+   "lre": "the model moves income from wages to capital",
+   "para": 5
+  },
+  {
+   "id": "EC-03",
+   "lre": "knowledge workers lose income in the model",
+   "para": 5
+  },
+  {
+   "id": "EC-04",
+   "lre": "a headline number rests on an assumption",
+   "para": 30
+  }
+ ],
+ "originals": [
+  {
+   "id": "EC-O1",
+   "text": "average wages rise in every scenario",
+   "para": 3
+  }
+ ]
+}

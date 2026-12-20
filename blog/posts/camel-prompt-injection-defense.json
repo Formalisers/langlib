@@ -1,0 +1,33 @@
+{
+ "slug": "camel-prompt-injection-defense",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "CM-01",
+   "lre": "a polite prompt does not secure a model",
+   "para": 76
+  },
+  {
+   "id": "CM-02",
+   "lre": "the architecture must separate the data from the control",
+   "para": 77
+  },
+  {
+   "id": "CM-03",
+   "lre": "an injected instruction can hijack a document summariser",
+   "para": 3
+  },
+  {
+   "id": "CM-04",
+   "lre": "security comes from the architecture",
+   "para": 77
+  }
+ ],
+ "originals": [
+  {
+   "id": "CM-O1",
+   "text": "you cannot trust the model to behave because you asked nicely",
+   "para": 76
+  }
+ ]
+}

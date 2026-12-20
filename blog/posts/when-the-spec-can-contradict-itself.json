@@ -1,0 +1,34 @@
+{
+ "slug": "when-the-spec-can-contradict-itself",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "SX-01",
+   "lre": "a green tick cannot flatter the kernel",
+   "para": 0
+  },
+  {
+   "id": "SX-02",
+   "lre": "the useful verdict is a failure",
+   "para": 28,
+   "drafted": "the useful verdict is the fail"
+  },
+  {
+   "id": "SX-03",
+   "lre": "a one-line change can falsify an old rule",
+   "para": 1
+  },
+  {
+   "id": "SX-04",
+   "lre": "every proof kernel is a formal layer",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "SX-O1",
+   "text": "the examiner is a proof kernel",
+   "para": 3
+  }
+ ]
+}

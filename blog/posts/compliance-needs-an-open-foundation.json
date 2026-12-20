@@ -1,0 +1,39 @@
+{
+ "slug": "compliance-needs-an-open-foundation",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "CO-01",
+   "lre": "compliance has a semantics problem",
+   "para": 0
+  },
+  {
+   "id": "CO-02",
+   "lre": "a green result hides its epistemic status",
+   "para": 3
+  },
+  {
+   "id": "CO-03",
+   "lre": "a customer cannot see the mechanical check behind a green result",
+   "para": 3,
+   "drafted": "a customer cannot see the mechanical checks behind a green result"
+  },
+  {
+   "id": "CO-04",
+   "lre": "an open foundation exposes the ambiguity",
+   "para": 140
+  },
+  {
+   "id": "CO-05",
+   "lre": "the goal is not the removal of ambiguity",
+   "para": 140
+  }
+ ],
+ "originals": [
+  {
+   "id": "CO-O1",
+   "text": "so the right goal is not to eliminate ambiguity",
+   "para": 140
+  }
+ ]
+}

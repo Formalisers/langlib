@@ -1,0 +1,29 @@
+{"slug": "lean-ready-english", "readMode": "full",
+ "claims": [
+  {"id": "LRE-01", "lre": "a language model guesses the meaning of a rule", "para": 0},
+  {"id": "LRE-02", "lre": "a wrong guess becomes a precise mistake", "para": 0},
+  {"id": "LRE-03", "lre": "a precise mistake looks trustworthy", "para": 0},
+  {"id": "LRE-04", "lre": "every accepted sentence has one declared meaning", "para": 4},
+  {"id": "LRE-05", "lre": "the parser rejects a sentence which contains an undefined word", "para": 19},
+  {"id": "LRE-06", "lre": "a rejection names the word at fault", "para": 10},
+  {"id": "LRE-07", "lre": "a rule has one meaning if the parser accepts a rule", "para": 4},
+  {"id": "LRE-08", "lre": "a machine can verify a rule if a rule has one meaning", "para": 46},
+  {"id": "LRE-09", "lre": "a model never decides the meaning of a rule", "para": 46},
+  {"id": "LRE-10", "lre": "a person must approve the canonical English", "para": 46},
+  {"id": "LRE-11", "lre": "the round-trip theorem covers each value of the IR", "para": 20},
+  {"id": "LRE-12", "lre": "a sufficient condition is different from a necessary condition", "para": 22},
+  {"id": "LRE-13", "lre": "the rate of accepted sentences is a vanity number", "para": 50},
+  {"id": "LRE-14", "lre": "a drafting model can bend a requirement into an accepted pattern", "para": 50},
+  {"id": "LRE-15", "lre": "the useful metric counts each accepted sentence which misstates the intent of the author", "para": 50},
+  {"id": "LRE-16", "lre": "LangLib does not prove the choice of the drafter", "para": 53},
+  {"id": "LRE-17", "lre": "every rejected sentence is an untestable commitment", "para": 44},
+  {"id": "LRE-18", "lre": "the word unless lacks a definition", "para": 31},
+  {"id": "LRE-19", "lre": "a vague word stays rejected until a person defines the vague word", "para": 51},
+  {"id": "LRE-20", "lre": "a controlled language costs less than a misreading", "para": 48}
+ ],
+ "originals": [
+  {"id": "LRE-O1", "text": "the person brings context and charity", "para": 0},
+  {"id": "LRE-O2", "text": "it is the most important output the system has", "para": 10},
+  {"id": "LRE-O3", "text": "what this needs from a firm is modest", "para": 45},
+  {"id": "LRE-O4", "text": "parse rate is a vanity number", "para": 50}
+ ]}

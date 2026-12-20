@@ -1,0 +1,33 @@
+{
+ "slug": "the-gun-did-not-win",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "GN-01",
+   "lre": "the gunpowder story is largely wrong",
+   "para": 1
+  },
+  {
+   "id": "GN-02",
+   "lre": "the sign-off role does not buy power",
+   "para": 48
+  },
+  {
+   "id": "GN-03",
+   "lre": "a country needs a differentiated asset",
+   "para": 48
+  },
+  {
+   "id": "GN-04",
+   "lre": "power goes to the hard-to-replace party",
+   "para": 48
+  }
+ ],
+ "originals": [
+  {
+   "id": "GN-O1",
+   "text": "what buys you something is being hard to replace",
+   "para": 48
+  }
+ ]
+}

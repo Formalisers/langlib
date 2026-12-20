@@ -1,0 +1,33 @@
+{
+ "slug": "the-checking-threshold",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "CT-01",
+   "lre": "an organisation has convex returns when the checking rate exceeds the error rate",
+   "para": 3
+  },
+  {
+   "id": "CT-02",
+   "lre": "copies of one model repeat an honest error",
+   "para": 59
+  },
+  {
+   "id": "CT-03",
+   "lre": "an independent checker catches an honest error",
+   "para": 59
+  },
+  {
+   "id": "CT-04",
+   "lre": "a proof kernel disagrees with a wrong derivation",
+   "para": 59
+  }
+ ],
+ "originals": [
+  {
+   "id": "CT-O1",
+   "text": "copies agree about what is reasonable",
+   "para": 59
+  }
+ ]
+}

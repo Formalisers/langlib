@@ -1,0 +1,43 @@
+{
+ "slug": "floating-theories",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "FT-01",
+   "lre": "a floating theory has connected conclusions",
+   "para": 3
+  },
+  {
+   "id": "FT-02",
+   "lre": "a floating theory has unanchored premises",
+   "para": 3
+  },
+  {
+   "id": "FT-03",
+   "lre": "a proof does not anchor a premise",
+   "para": 73
+  },
+  {
+   "id": "FT-04",
+   "lre": "a floating theory becomes a hazard when a floating theory looks moored",
+   "para": 72
+  },
+  {
+   "id": "FT-05",
+   "lre": "a proof ties each conclusion to a premise",
+   "para": 73
+  },
+  {
+   "id": "FT-06",
+   "lre": "a proof cannot tie a premise to the world",
+   "para": 73
+  }
+ ],
+ "originals": [
+  {
+   "id": "FT-O1",
+   "text": "a proof tells you that everything is held together",
+   "para": 73
+  }
+ ]
+}

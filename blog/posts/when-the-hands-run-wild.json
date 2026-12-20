@@ -1,0 +1,28 @@
+{
+ "slug": "when-the-hands-run-wild",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "HR-01",
+   "lre": "OpenClaw shows the cost of unbounded hands",
+   "para": 0
+  },
+  {
+   "id": "HR-02",
+   "lre": "a value statement does not stop an exfiltration",
+   "para": 0
+  },
+  {
+   "id": "HR-03",
+   "lre": "a formal capability bound stops an exfiltration",
+   "para": 0
+  }
+ ],
+ "originals": [
+  {
+   "id": "HR-O1",
+   "text": "from a capability perspective it was groundbreaking",
+   "para": 2
+  }
+ ]
+}

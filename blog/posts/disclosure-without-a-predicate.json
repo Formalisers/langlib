@@ -1,0 +1,33 @@
+{
+ "slug": "disclosure-without-a-predicate",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "DP-01",
+   "lre": "a checker of the published policy cannot decide the duty",
+   "para": 1
+  },
+  {
+   "id": "DP-02",
+   "lre": "the truth of the policy lives outside the policy",
+   "para": 1
+  },
+  {
+   "id": "DP-03",
+   "lre": "coverage is monotonic",
+   "para": 1
+  },
+  {
+   "id": "DP-04",
+   "lre": "a longer list never loses coverage",
+   "para": 1
+  }
+ ],
+ "originals": [
+  {
+   "id": "DP-O1",
+   "text": "it goes less far than the essay I published in August said it would",
+   "para": 0
+  }
+ ]
+}

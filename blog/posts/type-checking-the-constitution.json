@@ -1,0 +1,28 @@
+{
+ "slug": "type-checking-the-constitution",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "TC-01",
+   "lre": "the constitution states a set of properties",
+   "para": 3
+  },
+  {
+   "id": "TC-02",
+   "lre": "a type checker tests the consistency of the constitution",
+   "para": 2
+  },
+  {
+   "id": "TC-03",
+   "lre": "the constitution is a normative system",
+   "para": 2
+  }
+ ],
+ "originals": [
+  {
+   "id": "TC-O1",
+   "text": "this essay takes them up on it",
+   "para": 1
+  }
+ ]
+}

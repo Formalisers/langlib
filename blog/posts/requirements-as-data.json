@@ -1,0 +1,33 @@
+{
+ "slug": "requirements-as-data",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "RD-01",
+   "lre": "prose is the wrong container for a requirement",
+   "para": 0
+  },
+  {
+   "id": "RD-02",
+   "lre": "every requirement needs an owner",
+   "para": 0
+  },
+  {
+   "id": "RD-03",
+   "lre": "each requirement record has an id",
+   "para": 0
+  },
+  {
+   "id": "RD-04",
+   "lre": "a structured record surfaces an error at goods-in",
+   "para": 25
+  }
+ ],
+ "originals": [
+  {
+   "id": "RD-O1",
+   "text": "this is not a discipline problem",
+   "para": 2
+  }
+ ]
+}

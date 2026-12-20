@@ -1,0 +1,28 @@
+{
+ "slug": "the-trust-stack",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "TS-01",
+   "lre": "a language model chooses the default stack",
+   "para": 1
+  },
+  {
+   "id": "TS-02",
+   "lre": "AI concentrates taste",
+   "para": 2
+  },
+  {
+   "id": "TS-03",
+   "lre": "the default of a model becomes a market share",
+   "para": 1
+  }
+ ],
+ "originals": [
+  {
+   "id": "TS-O1",
+   "text": "that work is not going away",
+   "para": 36
+  }
+ ]
+}

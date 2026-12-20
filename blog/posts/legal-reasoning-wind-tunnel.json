@@ -1,0 +1,34 @@
+{
+ "slug": "legal-reasoning-wind-tunnel",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "WT-01",
+   "lre": "a lawyer rephrases a rule",
+   "para": 0
+  },
+  {
+   "id": "WT-02",
+   "lre": "a faithful formaliser gives one meaning to each rephrasing",
+   "para": 79
+  },
+  {
+   "id": "WT-03",
+   "lre": "a wind tunnel varies the phrasing of a rule",
+   "para": 78
+  },
+  {
+   "id": "WT-04",
+   "lre": "two of the five variants state different rules",
+   "para": 0
+  }
+ ],
+ "originals": [
+  {
+   "id": "WT-O1",
+   "text": "it needs a wind tunnel",
+   "para": 78
+  }
+ ],
+ "note": "WT-04 is the correction made in Lean-Ready English (para 24 there)."
+}

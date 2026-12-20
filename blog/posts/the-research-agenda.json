@@ -1,0 +1,28 @@
+{
+ "slug": "the-research-agenda",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "RA-01",
+   "lre": "the seven topics are under-integrated",
+   "para": 0
+  },
+  {
+   "id": "RA-02",
+   "lre": "a proof can carry a covert channel",
+   "para": 3
+  },
+  {
+   "id": "RA-03",
+   "lre": "a look-alike word can fool a controlled language",
+   "para": 12
+  }
+ ],
+ "originals": [
+  {
+   "id": "RA-O1",
+   "text": "so I ran it",
+   "para": 12
+  }
+ ]
+}

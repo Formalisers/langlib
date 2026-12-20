@@ -1,0 +1,33 @@
+{
+ "slug": "from-fixed-functions-to-negotiation-protocols",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "NP-01",
+   "lre": "a process specification replaces an outcome specification",
+   "para": 2
+  },
+  {
+   "id": "NP-02",
+   "lre": "a negotiation protocol dissolves the impossibility result",
+   "para": 2
+  },
+  {
+   "id": "NP-03",
+   "lre": "a boundary minimises the downside",
+   "para": 3
+  },
+  {
+   "id": "NP-04",
+   "lre": "a cooperative agreement creates a positive-sum arrangement",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "NP-O1",
+   "text": "it is a change of level",
+   "para": 2
+  }
+ ]
+}

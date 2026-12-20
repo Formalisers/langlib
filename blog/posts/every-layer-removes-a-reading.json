@@ -1,0 +1,43 @@
+{
+ "slug": "every-layer-removes-a-reading",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "LR-01",
+   "lre": "every formal layer removes a reading",
+   "para": 46
+  },
+  {
+   "id": "LR-02",
+   "lre": "a specification is a claim about a system",
+   "para": 1
+  },
+  {
+   "id": "LR-03",
+   "lre": "a proof about a specification does not see the system",
+   "para": 1
+  },
+  {
+   "id": "LR-04",
+   "lre": "the cost of divergence compounds at each reading",
+   "para": 3
+  },
+  {
+   "id": "LR-05",
+   "lre": "a monitor must read the events of the system",
+   "para": 45
+  },
+  {
+   "id": "LR-06",
+   "lre": "a formal layer earns a place only if the formal layer removes an ambiguity",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "LR-O1",
+   "text": "nothing in that loop looks at the system",
+   "para": 1
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+name: lake build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  merge_group:
+
+permissions:
+  contents: read
+
+env:
+  ELAN_VERSION: v4.5.0
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install elan (pinned release)
+        run: |
+          curl -sSfL "https://github.com/leanprover/elan/releases/download/${ELAN_VERSION}/elan-x86_64-unknown-linux-gnu.tar.gz" | tar xz
+          ./elan-init -y --default-toolchain "$(cat lean-toolchain)"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build (all proofs kernel-checked; one heavy module at a time)
+        run: |
+          mkdir -p blog/.eval
+          lake build LangLib.Lexicon LangLib.Core LangLib.WindTunnel LangLib.Folio
+          bash blog/build_seq.sh
+          lake build
+      - name: Trusted base (no sorry, native_decide, axiom; comment and string aware)
+        run: python3 scripts/check_trusted_base.py LangLib LangLib.lean lakefile.lean

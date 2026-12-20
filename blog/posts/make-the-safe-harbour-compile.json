@@ -1,0 +1,38 @@
+{
+ "slug": "make-the-safe-harbour-compile",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "SH-01",
+   "lre": "a vague paragraph slows adoption",
+   "para": 1
+  },
+  {
+   "id": "SH-02",
+   "lre": "a vague paragraph does not bite",
+   "para": 1
+  },
+  {
+   "id": "SH-03",
+   "lre": "writing the law in mathematics is a wrong instinct",
+   "para": 2
+  },
+  {
+   "id": "SH-04",
+   "lre": "a presumption of conformity should attach to a published predicate",
+   "para": 32
+  },
+  {
+   "id": "SH-05",
+   "lre": "a firm can execute the predicate",
+   "para": 32
+  }
+ ],
+ "originals": [
+  {
+   "id": "SH-O1",
+   "text": "that instinct is wrong and understanding exactly why is what produces the version that works",
+   "para": 2
+  }
+ ]
+}

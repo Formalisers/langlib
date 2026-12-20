@@ -1,0 +1,43 @@
+{
+ "slug": "a-trace-is-not-a-replay",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "TR-01",
+   "lre": "a verifiable trace splits into four guarantees",
+   "para": 1
+  },
+  {
+   "id": "TR-02",
+   "lre": "a faithful record does not imply a replay",
+   "para": 1
+  },
+  {
+   "id": "TR-03",
+   "lre": "the run obeys the rule if the certificate check passes",
+   "para": 1
+  },
+  {
+   "id": "TR-04",
+   "lre": "the certificate check passes only if a faithful record exists",
+   "para": 1
+  },
+  {
+   "id": "TR-05",
+   "lre": "the proof of obedience does not need regeneration",
+   "para": 1
+  },
+  {
+   "id": "TR-06",
+   "lre": "a hosted model does not guarantee an identical output",
+   "para": 67
+  }
+ ],
+ "originals": [
+  {
+   "id": "TR-O1",
+   "text": "some of what it said survives",
+   "para": 0
+  }
+ ]
+}

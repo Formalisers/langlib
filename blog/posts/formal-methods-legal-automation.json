@@ -1,0 +1,28 @@
+{
+ "slug": "formal-methods-legal-automation",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "FL-01",
+   "lre": "a formal method verifies a legal constraint",
+   "para": 2
+  },
+  {
+   "id": "FL-02",
+   "lre": "a requirements document specifies legal logic",
+   "para": 3
+  },
+  {
+   "id": "FL-03",
+   "lre": "generative AI drafts legal documents",
+   "para": 0
+  }
+ ],
+ "originals": [
+  {
+   "id": "FL-O1",
+   "text": "the legal technology landscape is experiencing a tension",
+   "para": 0
+  }
+ ]
+}

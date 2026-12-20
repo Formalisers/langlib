@@ -1,0 +1,29 @@
+{
+ "slug": "the-last-person-who-knows-how",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "LP-01",
+   "lre": "the capacity of rejection wears out",
+   "para": 1
+  },
+  {
+   "id": "LP-02",
+   "lre": "a sign-off log cannot show the condition of the review capacity",
+   "para": 1,
+   "drafted": "a sign-off log cannot show the state of the review capacity"
+  },
+  {
+   "id": "LP-03",
+   "lre": "a firm should seed known errors into its review",
+   "para": 1
+  }
+ ],
+ "originals": [
+  {
+   "id": "LP-O1",
+   "text": "the capacity to reject is an asset that wears out or fails to form and a sign-off log cannot show its state",
+   "para": 1
+  }
+ ]
+}

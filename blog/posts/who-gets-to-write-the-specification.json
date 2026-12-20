@@ -1,0 +1,44 @@
+{
+ "slug": "who-gets-to-write-the-specification",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "WS-01",
+   "lre": "correctness is different from validity",
+   "para": 2
+  },
+  {
+   "id": "WS-02",
+   "lre": "validity is different from authority",
+   "para": 2
+  },
+  {
+   "id": "WS-03",
+   "lre": "verification delivers correctness",
+   "para": 2
+  },
+  {
+   "id": "WS-04",
+   "lre": "the authority question stays outside the kernel",
+   "para": 65,
+   "drafted": "the kernel cannot answer the authority question"
+  },
+  {
+   "id": "WS-05",
+   "lre": "an executable specification removes the slack of a case worker",
+   "para": 25
+  },
+  {
+   "id": "WS-06",
+   "lre": "precision sharpens the real disagreement",
+   "para": 64
+  }
+ ],
+ "originals": [
+  {
+   "id": "WS-O1",
+   "text": "the kernel can answer that",
+   "para": 65
+  }
+ ]
+}

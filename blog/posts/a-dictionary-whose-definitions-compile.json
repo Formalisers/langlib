@@ -1,0 +1,48 @@
+{
+ "slug": "a-dictionary-whose-definitions-compile",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "DC-01",
+   "lre": "every ordinary dictionary is circular",
+   "para": 0
+  },
+  {
+   "id": "DC-02",
+   "lre": "a compiled dictionary forbids a circular definition",
+   "para": 1
+  },
+  {
+   "id": "DC-03",
+   "lre": "a kernel checks each definition of the compiled dictionary",
+   "para": 2
+  },
+  {
+   "id": "DC-04",
+   "lre": "a full definition is a biconditional",
+   "para": 17
+  },
+  {
+   "id": "DC-05",
+   "lre": "a borrowed word costs less than a coined word",
+   "para": 20
+  },
+  {
+   "id": "DC-06",
+   "lre": "a distributional suggestion is not a proved fact",
+   "para": 47
+  },
+  {
+   "id": "DC-07",
+   "lre": "the world decides the survival of a coined word",
+   "para": 42
+  }
+ ],
+ "originals": [
+  {
+   "id": "DC-O1",
+   "text": "lexicographers know this and shrug a dictionary is a device for people who already speak the language so the circle is load-bearing",
+   "para": 0
+  }
+ ]
+}

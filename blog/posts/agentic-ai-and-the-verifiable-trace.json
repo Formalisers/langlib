@@ -1,0 +1,34 @@
+{
+ "slug": "agentic-ai-and-the-verifiable-trace",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "AV-01",
+   "lre": "every data protection concern reduces to one question",
+   "para": 0
+  },
+  {
+   "id": "AV-02",
+   "lre": "an agentic system should prove its compliance",
+   "para": 3
+  },
+  {
+   "id": "AV-03",
+   "lre": "a promise of compliance is not a proof of compliance",
+   "para": 3
+  },
+  {
+   "id": "AV-04",
+   "lre": "the three themes of the ICO are outcomes",
+   "para": 2
+  }
+ ],
+ "originals": [
+  {
+   "id": "AV-O1",
+   "text": "but a diagnosis is not a treatment",
+   "para": 2
+  }
+ ],
+ "note": "Corrected by A Trace Is Not a Replay; both are translated as written."
+}

@@ -1,0 +1,38 @@
+{
+ "slug": "refactor-the-workflow-not-the-worker",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "RW-01",
+   "lre": "the dependency structure is the unit of redesign",
+   "para": 1
+  },
+  {
+   "id": "RW-02",
+   "lre": "an informational dependency can move upstream",
+   "para": 1
+  },
+  {
+   "id": "RW-03",
+   "lre": "an authority dependency must stay with a named approver",
+   "para": 1
+  },
+  {
+   "id": "RW-04",
+   "lre": "one identity should not own each approval",
+   "para": 77
+  },
+  {
+   "id": "RW-05",
+   "lre": "the clerks were not slow",
+   "para": 76
+  }
+ ],
+ "originals": [
+  {
+   "id": "RW-O1",
+   "text": "the clerks were not slow and nothing about the people needed fixing",
+   "para": 76
+  }
+ ]
+}

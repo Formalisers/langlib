@@ -1,0 +1,38 @@
+{
+ "slug": "a-summary-is-not-a-permission",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "SP-01",
+   "lre": "a summary of a grant is evidence about a grant",
+   "para": 2
+  },
+  {
+   "id": "SP-02",
+   "lre": "the memory of an agent should not decide an act",
+   "para": 2
+  },
+  {
+   "id": "SP-03",
+   "lre": "a summary never widens the grant",
+   "para": 2
+  },
+  {
+   "id": "SP-04",
+   "lre": "a gate must compare the act with the ledger",
+   "para": 2
+  },
+  {
+   "id": "SP-05",
+   "lre": "the ledger decides each act",
+   "para": 43
+  }
+ ],
+ "originals": [
+  {
+   "id": "SP-O1",
+   "text": "every part of that chain behaved",
+   "para": 1
+  }
+ ]
+}

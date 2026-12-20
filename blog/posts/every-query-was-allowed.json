@@ -1,0 +1,39 @@
+{
+ "slug": "every-query-was-allowed",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "QA-01",
+   "lre": "confidentiality is a property of a transcript",
+   "para": 3
+  },
+  {
+   "id": "QA-02",
+   "lre": "a check of one query cannot protect a fact",
+   "para": 3
+  },
+  {
+   "id": "QA-03",
+   "lre": "two permitted totals can reveal a privileged conclusion",
+   "para": 2,
+   "drafted": "two permitted counts can reveal a privileged conclusion"
+  },
+  {
+   "id": "QA-04",
+   "lre": "a permission answers one question",
+   "para": 55
+  },
+  {
+   "id": "QA-05",
+   "lre": "the protected fact lives in the difference between two log lines",
+   "para": 55
+  }
+ ],
+ "originals": [
+  {
+   "id": "QA-O1",
+   "text": "every query was allowed every log line is green and nothing malfunctioned",
+   "para": 2
+  }
+ ]
+}

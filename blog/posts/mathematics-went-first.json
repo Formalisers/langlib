@@ -1,0 +1,33 @@
+{
+ "slug": "mathematics-went-first",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "MF-01",
+   "lre": "the proofs were not the bottleneck",
+   "para": 63
+  },
+  {
+   "id": "MF-02",
+   "lre": "the statements were the bottleneck",
+   "para": 63
+  },
+  {
+   "id": "MF-03",
+   "lre": "an elementary statement does not need a semantic alignment check",
+   "para": 2
+  },
+  {
+   "id": "MF-04",
+   "lre": "a cheap proof moves the work to the statement",
+   "para": 63
+  }
+ ],
+ "originals": [
+  {
+   "id": "MF-O1",
+   "text": "the proofs were not the bottleneck",
+   "para": 63
+  }
+ ]
+}

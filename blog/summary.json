@@ -1,0 +1,501 @@
+{
+ "_comment": "Summary derivation, themes, top level and aphorisms (values). Steps are checked and proved sound in LangLib/Blog/Summary.lean; the per-essay level is computed by blog/gen.py into blog/summary-tree.json. Theme and top selection, and the choice of aphorisms, are editorial judgement: only 'derived' items are claimed as entailed.",
+ "steps": [
+  {
+   "id": "S-01",
+   "rule": "chainSuff",
+   "prem": [
+    "LRE-08",
+    "LRE-07"
+   ],
+   "lre": "a machine can verify a rule if the parser accepts a rule"
+  },
+  {
+   "id": "S-02",
+   "rule": "chainNec",
+   "prem": [
+    "PP-04",
+    "PP-05"
+   ],
+   "lre": "an agent obeys the policy only if the adapter asks the policy about each effect"
+  },
+  {
+   "id": "S-03",
+   "rule": "chainNec",
+   "prem": [
+    "WP-01",
+    "WP-02"
+   ],
+   "lre": "an encoded rule stays true only if somebody pays the owner"
+  },
+  {
+   "id": "S-04",
+   "rule": "chainEvery",
+   "prem": [
+    "EP-02",
+    "EP-04"
+   ],
+   "lre": "every missed meal deserves priority over a reversible loss"
+  },
+  {
+   "id": "S-05",
+   "rule": "conjIntro",
+   "prem": [
+    "LRE-02",
+    "LRE-03"
+   ],
+   "lre": "a wrong guess becomes a precise mistake and a precise mistake looks trustworthy"
+  },
+  {
+   "id": "S-06",
+   "rule": "conjIntro",
+   "prem": [
+    "PP-02",
+    "PP-08"
+   ],
+   "lre": "a proof about a policy never covers the deployed code and the kernel does not see the tool"
+  },
+  {
+   "id": "S-07",
+   "rule": "chainEvery",
+   "prem": [
+    "SX-04",
+    "LR-01"
+   ],
+   "lre": "every proof kernel removes a reading"
+  },
+  {
+   "id": "S-08",
+   "rule": "chainEvery",
+   "prem": [
+    "YP-01",
+    "YP-02"
+   ],
+   "lre": "every permission has a staleness window"
+  },
+  {
+   "id": "S-09",
+   "rule": "inst",
+   "prem": [
+    "WP-09",
+    "WP-15"
+   ],
+   "lre": "the limitation rule needs an owner"
+  },
+  {
+   "id": "S-10",
+   "rule": "instNo",
+   "prem": [
+    "JF-01",
+    "JF-02"
+   ],
+   "lre": "a section 25 formula never satisfies the three fairness properties"
+  },
+  {
+   "id": "S-11",
+   "rule": "chainSuff",
+   "prem": [
+    "LL-03",
+    "LL-04"
+   ],
+   "lre": "a legal answer is checkable if LegalLean checks the reasoning"
+  },
+  {
+   "id": "S-12",
+   "rule": "conjIntro",
+   "prem": [
+    "ND-04",
+    "SC-03"
+   ],
+   "lre": "a corpus without deletion cannot compound and a coping organisation loses the compounding capacity"
+  },
+  {
+   "id": "S-13",
+   "rule": "conjIntro",
+   "prem": [
+    "MF-01",
+    "MF-02"
+   ],
+   "lre": "the proofs were not the bottleneck and the statements were the bottleneck"
+  },
+  {
+   "id": "S-14",
+   "rule": "conjIntro",
+   "prem": [
+    "FT-06",
+    "LR-03"
+   ],
+   "lre": "a proof cannot tie a premise to the world and a proof about a specification does not see the system"
+  },
+  {
+   "id": "S-15",
+   "rule": "conjIntro",
+   "prem": [
+    "YP-04",
+    "YP-05"
+   ],
+   "lre": "a theorem never goes stale and a reliance can go stale"
+  },
+  {
+   "id": "S-16",
+   "rule": "conjIntro",
+   "prem": [
+    "WS-01",
+    "WS-02"
+   ],
+   "lre": "correctness is different from validity and validity is different from authority"
+  },
+  {
+   "id": "S-17",
+   "rule": "conjIntro",
+   "prem": [
+    "PA-03",
+    "WS-04"
+   ],
+   "lre": "a proof does not give an appeal and the authority question stays outside the kernel"
+  },
+  {
+   "id": "S-18",
+   "rule": "conjIntro",
+   "prem": [
+    "AY-01",
+    "SP-03"
+   ],
+   "lre": "each delegation hop must narrow the grant and a summary never widens the grant"
+  }
+ ],
+ "themes": {
+  "meaning": {
+   "title": "a sentence needs one meaning",
+   "keep": [
+    "S-05",
+    "S-01",
+    "ART-07",
+    "LRE-13",
+    "LRE-17",
+    "TW-01",
+    "WT-02"
+   ]
+  },
+  "links": {
+   "title": "a proof covers a model",
+   "keep": [
+    "S-06",
+    "S-14",
+    "PP-09",
+    "PP-10",
+    "CE-05",
+    "SX-01",
+    "S-07",
+    "DL-03"
+   ]
+  },
+  "authority": {
+   "title": "a permission is a cached answer",
+   "keep": [
+    "S-08",
+    "S-18",
+    "QA-04",
+    "SP-02",
+    "S-17",
+    "S-16",
+    "RW-04"
+   ]
+  },
+  "upkeep": {
+   "title": "a true rule needs a paid owner",
+   "keep": [
+    "S-03",
+    "S-09",
+    "WP-11",
+    "S-12",
+    "ND-02",
+    "LP-01"
+   ]
+  },
+  "limits": {
+   "title": "a limit is a design input",
+   "keep": [
+    "S-04",
+    "S-10",
+    "NB-01",
+    "MH-02",
+    "CT-02",
+    "NA-01"
+   ]
+  },
+  "statements": {
+   "title": "the statement is the bottleneck",
+   "keep": [
+    "S-13",
+    "MF-04",
+    "FT-05",
+    "S-15"
+   ]
+  }
+ },
+ "top": [
+  "S-05",
+  "S-13",
+  "S-14",
+  "PP-10",
+  "S-08",
+  "S-03",
+  "S-04"
+ ],
+ "aphorisms": [
+  {
+   "id": "A-01",
+   "kind": "claim",
+   "of": "LRE-02",
+   "lre": "a wrong guess becomes a precise mistake",
+   "posts": [
+    "lean-ready-english"
+   ]
+  },
+  {
+   "id": "A-02",
+   "kind": "claim",
+   "of": "LRE-13",
+   "lre": "the rate of accepted sentences is a vanity number",
+   "posts": [
+    "lean-ready-english"
+   ]
+  },
+  {
+   "id": "A-03",
+   "kind": "claim",
+   "of": "LRE-17",
+   "lre": "every rejected sentence is an untestable commitment",
+   "posts": [
+    "lean-ready-english"
+   ]
+  },
+  {
+   "id": "A-04",
+   "kind": "claim",
+   "of": "PP-09",
+   "lre": "a theorem about a table is not a theorem about a tool",
+   "posts": [
+    "the-proof-passed-the-wrong-thing-ran"
+   ]
+  },
+  {
+   "id": "A-05",
+   "kind": "claim",
+   "of": "PP-10",
+   "lre": "one open link refuses the release",
+   "posts": [
+    "the-proof-passed-the-wrong-thing-ran"
+   ]
+  },
+  {
+   "id": "A-06",
+   "kind": "claim",
+   "of": "WP-11",
+   "lre": "a corpus without an owner goes dark",
+   "posts": [
+    "who-pays-to-keep-it-true"
+   ]
+  },
+  {
+   "id": "A-07",
+   "kind": "derived",
+   "of": "S-03",
+   "lre": "an encoded rule stays true only if somebody pays the owner",
+   "posts": [
+    "who-pays-to-keep-it-true"
+   ]
+  },
+  {
+   "id": "A-08",
+   "kind": "derived",
+   "of": "S-04",
+   "lre": "every missed meal deserves priority over a reversible loss",
+   "posts": [
+    "energy-pinch-point"
+   ]
+  },
+  {
+   "id": "A-09",
+   "kind": "derived",
+   "of": "S-08",
+   "lre": "every permission has a staleness window",
+   "posts": [
+    "yesterdays-permission"
+   ]
+  },
+  {
+   "id": "A-10",
+   "kind": "claim",
+   "of": "SP-03",
+   "lre": "a summary never widens the grant",
+   "posts": [
+    "a-summary-is-not-a-permission"
+   ]
+  },
+  {
+   "id": "A-11",
+   "kind": "claim",
+   "of": "PA-03",
+   "lre": "a proof does not give an appeal",
+   "posts": [
+    "a-proof-is-not-an-appeal"
+   ]
+  },
+  {
+   "id": "A-12",
+   "kind": "claim",
+   "of": "FT-06",
+   "lre": "a proof cannot tie a premise to the world",
+   "posts": [
+    "floating-theories"
+   ]
+  },
+  {
+   "id": "A-13",
+   "kind": "claim",
+   "of": "CE-05",
+   "lre": "an unfailable check is True in a costume",
+   "posts": [
+    "continuous-enforcement-continuous-verification"
+   ]
+  },
+  {
+   "id": "A-14",
+   "kind": "claim",
+   "of": "QA-04",
+   "lre": "a permission answers one question",
+   "posts": [
+    "every-query-was-allowed"
+   ]
+  },
+  {
+   "id": "A-15",
+   "kind": "claim",
+   "of": "ND-04",
+   "lre": "a corpus without deletion cannot compound",
+   "posts": [
+    "nobody-is-paid-to-delete"
+   ]
+  },
+  {
+   "id": "A-16",
+   "kind": "derived",
+   "of": "S-13",
+   "lre": "the proofs were not the bottleneck and the statements were the bottleneck",
+   "posts": [
+    "mathematics-went-first"
+   ]
+  },
+  {
+   "id": "A-17",
+   "kind": "claim",
+   "of": "SX-01",
+   "lre": "a green tick cannot flatter the kernel",
+   "posts": [
+    "when-the-spec-can-contradict-itself"
+   ]
+  },
+  {
+   "id": "A-18",
+   "kind": "claim",
+   "of": "NB-01",
+   "lre": "doing nothing satisfies each prohibition",
+   "posts": [
+    "never-breaks-a-rule-never-finishes"
+   ]
+  },
+  {
+   "id": "A-19",
+   "kind": "claim",
+   "of": "PW-01",
+   "lre": "a contained agent beats an unbounded agent",
+   "posts": [
+    "power-without-promiscuity"
+   ]
+  },
+  {
+   "id": "A-20",
+   "kind": "claim",
+   "of": "SX-02",
+   "lre": "the useful verdict is a failure",
+   "posts": [
+    "when-the-spec-can-contradict-itself"
+   ]
+  },
+  {
+   "id": "A-21",
+   "kind": "derived",
+   "of": "S-07",
+   "lre": "every proof kernel removes a reading",
+   "posts": [
+    "every-layer-removes-a-reading",
+    "when-the-spec-can-contradict-itself"
+   ]
+  },
+  {
+   "id": "A-22",
+   "kind": "derived",
+   "of": "S-10",
+   "lre": "a section 25 formula never satisfies the three fairness properties",
+   "posts": [
+    "the-judges-impossible-function"
+   ]
+  },
+  {
+   "id": "A-23",
+   "kind": "claim",
+   "of": "WS-04",
+   "lre": "the authority question stays outside the kernel",
+   "posts": [
+    "who-gets-to-write-the-specification"
+   ]
+  },
+  {
+   "id": "A-24",
+   "kind": "claim",
+   "of": "NA-01",
+   "lre": "a coalition reaches a capability which each member lacks",
+   "posts": [
+    "nobody-authorised-the-combination"
+   ]
+  },
+  {
+   "id": "A-25",
+   "kind": "claim",
+   "of": "CT-02",
+   "lre": "copies of one model repeat an honest error",
+   "posts": [
+    "the-checking-threshold"
+   ]
+  },
+  {
+   "id": "A-26",
+   "kind": "claim",
+   "of": "RM-05",
+   "lre": "a sorry marks the point of human judgement",
+   "posts": [
+    "from-roles-to-morphisms"
+   ]
+  },
+  {
+   "id": "A-27",
+   "kind": "derived",
+   "of": "S-15",
+   "lre": "a theorem never goes stale and a reliance can go stale",
+   "posts": [
+    "yesterdays-permission"
+   ]
+  },
+  {
+   "id": "A-28",
+   "kind": "derived",
+   "of": "S-01",
+   "lre": "a machine can verify a rule if the parser accepts a rule",
+   "posts": [
+    "lean-ready-english"
+   ]
+  }
+ ]
+}

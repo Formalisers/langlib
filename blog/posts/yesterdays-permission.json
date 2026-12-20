@@ -1,0 +1,38 @@
+{
+ "slug": "yesterdays-permission",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "YP-01",
+   "lre": "every permission is a cached answer",
+   "para": 2
+  },
+  {
+   "id": "YP-02",
+   "lre": "every cached answer has a staleness window",
+   "para": 2
+  },
+  {
+   "id": "YP-03",
+   "lre": "revocation is a race",
+   "para": 2
+  },
+  {
+   "id": "YP-04",
+   "lre": "a theorem never goes stale",
+   "para": 10
+  },
+  {
+   "id": "YP-05",
+   "lre": "a reliance can go stale",
+   "para": 10
+  }
+ ],
+ "originals": [
+  {
+   "id": "YP-O1",
+   "text": "so a theorem cannot go stale and a reliance can",
+   "para": 10
+  }
+ ]
+}

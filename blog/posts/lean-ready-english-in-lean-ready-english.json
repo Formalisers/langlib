@@ -1,0 +1,13 @@
+{"slug": "lean-ready-english-in-lean-ready-english", "readMode": "full",
+ "note": "The whole page is already Lean-ready English: its 81 sentences are LangLib.Article, checked by article_ok. These claims are Article sentences with the lead connective removed.",
+ "claims": [
+  {"id": "ART-01", "lre": "a language model reads a rule", "para": 9},
+  {"id": "ART-02", "lre": "a wrong guess becomes a precise mistake", "para": 11},
+  {"id": "ART-03", "lre": "every Lean-ready sentence has one declared meaning", "para": 17},
+  {"id": "ART-04", "lre": "the parser rejects an unknown pattern", "para": 21},
+  {"id": "ART-05", "lre": "a rejected sentence never gets a meaning", "para": 22},
+  {"id": "ART-06", "lre": "no language model decides the meaning of a sentence", "para": 23},
+  {"id": "ART-07", "lre": "a person must approve each meaning", "para": 24},
+  {"id": "ART-08", "lre": "the build check fails if one sentence is rejected", "para": 4}
+ ],
+ "originals": []}

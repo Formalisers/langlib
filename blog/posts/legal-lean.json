@@ -1,0 +1,38 @@
+{
+ "slug": "legal-lean",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "LL-01",
+   "lre": "LegalLean is a verification layer",
+   "para": 3
+  },
+  {
+   "id": "LL-02",
+   "lre": "LegalLean checks the consistency of a legal formalisation",
+   "para": 2
+  },
+  {
+   "id": "LL-03",
+   "lre": "a legal answer is checkable if the reasoning has a certificate",
+   "para": 1
+  },
+  {
+   "id": "LL-04",
+   "lre": "the reasoning has a certificate if LegalLean checks the reasoning",
+   "para": 2
+  },
+  {
+   "id": "LL-05",
+   "lre": "a formalisation boundary marks a contested term",
+   "para": 44
+  }
+ ],
+ "originals": [
+  {
+   "id": "LL-O1",
+   "text": "the distinction matters",
+   "para": 3
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "elan-beam-agents",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "EL-01",
+   "lre": "an agent needs an operating system",
+   "para": 3
+  },
+  {
+   "id": "EL-02",
+   "lre": "agent reliability is a solved telecom problem",
+   "para": 3
+  },
+  {
+   "id": "EL-03",
+   "lre": "a supervisor revives a failed process",
+   "para": 3
+  },
+  {
+   "id": "EL-04",
+   "lre": "a crash should not erase forty minutes of work",
+   "para": 1
+  }
+ ],
+ "originals": [
+  {
+   "id": "EL-O1",
+   "text": "the thesis is simple the problem we call agent reliability is actually the problem that telecom engineers solved forty years ago and we should use their solution",
+   "para": 3
+  }
+ ]
+}

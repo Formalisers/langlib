@@ -1,0 +1,48 @@
+{
+ "slug": "continuous-enforcement-continuous-verification",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "CE-01",
+   "lre": "an unguided loop is not a control loop",
+   "para": 0
+  },
+  {
+   "id": "CE-02",
+   "lre": "a control loop needs a comparator",
+   "para": 2
+  },
+  {
+   "id": "CE-03",
+   "lre": "continuous enforcement makes a recurring mistake uncommittable",
+   "para": 4
+  },
+  {
+   "id": "CE-04",
+   "lre": "a criterion is verified only if a counter-model exists",
+   "para": 59
+  },
+  {
+   "id": "CE-05",
+   "lre": "an unfailable check is True in a costume",
+   "para": 59
+  },
+  {
+   "id": "CE-06",
+   "lre": "jidoka stops the line at each defect",
+   "para": 3
+  },
+  {
+   "id": "CE-07",
+   "lre": "kaizen turns each defect into a permanent change",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "CE-O1",
+   "text": "the loop as everyone has noticed is the easy part",
+   "para": 74
+  }
+ ]
+}

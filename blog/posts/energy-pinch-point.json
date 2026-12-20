@@ -1,0 +1,18 @@
+{"slug": "energy-pinch-point", "readMode": "full",
+ "claims": [
+  {"id": "EP-01", "lre": "the pinch point arrives when the value of a joule for AI equals the value of a joule for food", "para": 36},
+  {"id": "EP-02", "lre": "every missed meal is an irreversible loss", "para": 51},
+  {"id": "EP-03", "lre": "every delayed model is a reversible loss", "para": 51},
+  {"id": "EP-04", "lre": "every irreversible loss deserves priority over a reversible loss", "para": 51},
+  {"id": "EP-05", "lre": "AI demand grows faster than food demand", "para": 49},
+  {"id": "EP-06", "lre": "a market cannot encode the priority of survival", "para": 51},
+  {"id": "EP-07", "lre": "a large AI provider should publish its energy use", "para": 105},
+  {"id": "EP-08", "lre": "the price signal hides the trade-off", "para": 52},
+  {"id": "EP-09", "lre": "efficiency research enables a higher floor", "para": 108},
+  {"id": "EP-10", "lre": "a kilocalorie is 4184 joules", "para": 40}
+ ],
+ "originals": [
+  {"id": "EP-O1", "text": "the challenge before us is clear", "para": 120},
+  {"id": "EP-O2", "text": "the energy pinch point raises profound ethical questions that transcend economic calculation", "para": 72},
+  {"id": "EP-O3", "text": "markets are excellent at optimisation but have no mechanism for prioritising survival over profit", "para": 112}
+ ]}

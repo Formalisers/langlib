@@ -1,0 +1,28 @@
+{
+ "slug": "power-without-promiscuity",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "PW-01",
+   "lre": "a contained agent beats an unbounded agent",
+   "para": 0
+  },
+  {
+   "id": "PW-02",
+   "lre": "an unbounded agent exposes each credential",
+   "para": 3
+  },
+  {
+   "id": "PW-03",
+   "lre": "the reach of an agent is its attack surface",
+   "para": 0
+  }
+ ],
+ "originals": [
+  {
+   "id": "PW-O1",
+   "text": "then reality arrived",
+   "para": 2
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "the-soul-and-the-hands-part-3",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "S3-01",
+   "lre": "Aristotle generates machine-checked proofs",
+   "para": 3
+  },
+  {
+   "id": "S3-02",
+   "lre": "an AI system can prove a capability theorem",
+   "para": 2
+  }
+ ],
+ "originals": [
+  {
+   "id": "S3-O1",
+   "text": "i decided to find out",
+   "para": 2
+  }
+ ]
+}

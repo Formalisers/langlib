@@ -1,0 +1,38 @@
+{
+ "slug": "nobody-is-paid-to-delete",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "ND-01",
+   "lre": "a rule corpus grows without bound",
+   "para": 3
+  },
+  {
+   "id": "ND-02",
+   "lre": "deletion is a dominated strategy for each author",
+   "para": 3
+  },
+  {
+   "id": "ND-03",
+   "lre": "an instruction cannot make deletion rational",
+   "para": 3
+  },
+  {
+   "id": "ND-04",
+   "lre": "a corpus without deletion cannot compound",
+   "para": 94
+  },
+  {
+   "id": "ND-05",
+   "lre": "the tenure of an author is shorter than the life of the artefact",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "ND-O1",
+   "text": "these corpora only grow",
+   "para": 1
+  }
+ ]
+}

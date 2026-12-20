@@ -1,0 +1,33 @@
+{
+ "slug": "the-translator-writes-the-rule",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "TW-01",
+   "lre": "a translator decides the meaning of a legal sentence",
+   "para": 3
+  },
+  {
+   "id": "TW-02",
+   "lre": "a check of the translation certifies the arrived reading",
+   "para": 3
+  },
+  {
+   "id": "TW-03",
+   "lre": "cheap translation removes the lawyer",
+   "para": 3
+  },
+  {
+   "id": "TW-04",
+   "lre": "an executable rule answers each interpretive question",
+   "para": 2
+  }
+ ],
+ "originals": [
+  {
+   "id": "TW-O1",
+   "text": "it cannot avoid the question",
+   "para": 2
+  }
+ ]
+}

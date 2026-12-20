@@ -1,0 +1,28 @@
+{
+ "slug": "nobody-authorised-the-combination",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "NA-01",
+   "lre": "a coalition reaches a capability which each member lacks",
+   "para": 0
+  },
+  {
+   "id": "NA-02",
+   "lre": "a safety case must verify the closure of the combination",
+   "para": 18
+  },
+  {
+   "id": "NA-03",
+   "lre": "the danger lives in the combination",
+   "para": 18
+  }
+ ],
+ "originals": [
+  {
+   "id": "NA-O1",
+   "text": "check the closure not the parts because the parts were never where the danger lived",
+   "para": 18
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "holding-water-with-our-hands",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "HW-01",
+   "lre": "a chaos monkey tests the law",
+   "para": 2
+  },
+  {
+   "id": "HW-02",
+   "lre": "the wind tunnel tests the translation",
+   "para": 2
+  },
+  {
+   "id": "HW-03",
+   "lre": "a judge should receive each contested boundary",
+   "para": 55
+  },
+  {
+   "id": "HW-04",
+   "lre": "the legislature should receive each sorry",
+   "para": 55
+  }
+ ],
+ "originals": [
+  {
+   "id": "HW-O1",
+   "text": "when Lean 4 says proven trust the machine",
+   "para": 55
+  }
+ ]
+}

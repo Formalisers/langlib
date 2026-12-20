@@ -1,0 +1,28 @@
+{
+ "slug": "the-soul-and-the-hands-part-2",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "S2-01",
+   "lre": "capability bounding is an old idea",
+   "para": 2
+  },
+  {
+   "id": "S2-02",
+   "lre": "seL4 proves the isolation of its components",
+   "para": 3
+  },
+  {
+   "id": "S2-03",
+   "lre": "a capability is an unforgeable reference",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "S2-O1",
+   "text": "the foundations already exist",
+   "para": 2
+  }
+ ]
+}

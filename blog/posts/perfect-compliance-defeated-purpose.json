@@ -1,0 +1,33 @@
+{
+ "slug": "perfect-compliance-defeated-purpose",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "PC-01",
+   "lre": "a published predicate is a free oracle for the cheapest passing route",
+   "para": 1
+  },
+  {
+   "id": "PC-02",
+   "lre": "a check of the filing cannot tell purpose from compliance",
+   "para": 1
+  },
+  {
+   "id": "PC-03",
+   "lre": "field sampling restores the purpose",
+   "para": 2
+  },
+  {
+   "id": "PC-04",
+   "lre": "a gamed predicate buys a burden shift",
+   "para": 0
+  }
+ ],
+ "originals": [
+  {
+   "id": "PC-O1",
+   "text": "i priced the second at nothing",
+   "para": 1
+  }
+ ]
+}

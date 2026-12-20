@@ -1,0 +1,33 @@
+{
+ "slug": "the-judges-impossible-function",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "JF-01",
+   "lre": "no fixed decision function satisfies the three fairness properties",
+   "para": 1
+  },
+  {
+   "id": "JF-02",
+   "lre": "a section 25 formula is a fixed decision function",
+   "para": 1
+  },
+  {
+   "id": "JF-03",
+   "lre": "judicial discretion is not a malfunction",
+   "para": 3
+  },
+  {
+   "id": "JF-04",
+   "lre": "the failure is the finding",
+   "para": 1
+  }
+ ],
+ "originals": [
+  {
+   "id": "JF-O1",
+   "text": "the failure is the finding",
+   "para": 1
+  }
+ ]
+}

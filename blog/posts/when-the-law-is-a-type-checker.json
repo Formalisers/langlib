@@ -1,0 +1,28 @@
+{
+ "slug": "when-the-law-is-a-type-checker",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "LT-01",
+   "lre": "an applicant must satisfy three of the eight criteria",
+   "para": 2
+  },
+  {
+   "id": "LT-02",
+   "lre": "the O-1A decision reduces to type checking",
+   "para": 3
+  },
+  {
+   "id": "LT-03",
+   "lre": "the O-1A boundary is architecturally clean",
+   "para": 1
+  }
+ ],
+ "originals": [
+  {
+   "id": "LT-O1",
+   "text": "the answer in this case is that it works",
+   "para": 1
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "slug": "who-pays-to-keep-it-true",
+ "readMode": "full",
+ "claims": [
+  {
+   "id": "WP-01",
+   "lre": "an encoded rule stays true only if an owner reviews the encoded rule",
+   "para": 34
+  },
+  {
+   "id": "WP-02",
+   "lre": "an owner reviews the encoded rule only if somebody pays the owner",
+   "para": 32
+  },
+  {
+   "id": "WP-03",
+   "lre": "an outsider controls the clock of the law",
+   "para": 2
+  },
+  {
+   "id": "WP-04",
+   "lre": "an abandoned legal library gives a false answer",
+   "para": 2
+  },
+  {
+   "id": "WP-05",
+   "lre": "an abandoned mathematical library gives an old answer",
+   "para": 9
+  },
+  {
+   "id": "WP-06",
+   "lre": "a grant moves a level",
+   "para": 14
+  },
+  {
+   "id": "WP-07",
+   "lre": "a grant does not alter a rate",
+   "para": 14
+  },
+  {
+   "id": "WP-08",
+   "lre": "an agent cannot own a rule",
+   "para": 34
+  },
+  {
+   "id": "WP-09",
+   "lre": "every encoded rule needs an owner",
+   "para": 37
+  },
+  {
+   "id": "WP-10",
+   "lre": "every encoded rule needs an expiry date",
+   "para": 37
+  },
+  {
+   "id": "WP-11",
+   "lre": "a corpus without an owner goes dark",
+   "para": 35
+  },
+  {
+   "id": "WP-12",
+   "lre": "cheap generation does not lower the cost of review",
+   "para": 44
+  },
+  {
+   "id": "WP-13",
+   "lre": "a fee should not buy a lighter test",
+   "para": 30
+  },
+  {
+   "id": "WP-14",
+   "lre": "the number of reviewed facts never exceeds the window times the capacity",
+   "para": 36
+  },
+  {
+   "id": "WP-15",
+   "lre": "the limitation rule is an encoded rule",
+   "para": 34
+  }
+ ],
+ "originals": [
+  {
+   "id": "WP-O1",
+   "text": "nobody has been told that the rules are their job",
+   "para": 0
+  },
+  {
+   "id": "WP-O2",
+   "text": "a person and a date is the answer",
+   "para": 37
+  },
+  {
+   "id": "WP-O3",
+   "text": "the check will be gamed once it is a target",
+   "para": 38
+  }
+ ]
+}

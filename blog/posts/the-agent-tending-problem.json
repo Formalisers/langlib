@@ -1,0 +1,28 @@
+{
+ "slug": "the-agent-tending-problem",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "AT-01",
+   "lre": "an idle agent waits for an instruction",
+   "para": 2
+  },
+  {
+   "id": "AT-02",
+   "lre": "idle-agent anxiety grows with the number of agents",
+   "para": 2
+  },
+  {
+   "id": "AT-03",
+   "lre": "an orchestrator beats more agents",
+   "para": 75
+  }
+ ],
+ "originals": [
+  {
+   "id": "AT-O1",
+   "text": "the solution is the same too",
+   "para": 76
+  }
+ ]
+}

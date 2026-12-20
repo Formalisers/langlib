@@ -1,0 +1,33 @@
+{
+ "slug": "never-breaks-a-rule-never-finishes",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "NB-01",
+   "lre": "doing nothing satisfies each prohibition",
+   "para": 1
+  },
+  {
+   "id": "NB-02",
+   "lre": "a rule set of prohibitions cannot tell an agent from a stopped clock",
+   "para": 1
+  },
+  {
+   "id": "NB-03",
+   "lre": "a deadline is a safety property",
+   "para": 1
+  },
+  {
+   "id": "NB-04",
+   "lre": "a blocked agent must escalate the matter",
+   "para": 0
+  }
+ ],
+ "originals": [
+  {
+   "id": "NB-O1",
+   "text": "a deadline is a safety property in Alpern and Schneider s sense",
+   "para": 1
+  }
+ ]
+}

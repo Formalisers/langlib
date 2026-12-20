@@ -1,0 +1,38 @@
+{
+ "slug": "from-roles-to-morphisms",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "RM-01",
+   "lre": "a role is a bundle of typed transformations",
+   "para": 0
+  },
+  {
+   "id": "RM-02",
+   "lre": "the morphisms carry the structure",
+   "para": 2
+  },
+  {
+   "id": "RM-03",
+   "lre": "AI fills the terms",
+   "para": 63
+  },
+  {
+   "id": "RM-04",
+   "lre": "a human must declare the types",
+   "para": 63
+  },
+  {
+   "id": "RM-05",
+   "lre": "a sorry marks the point of human judgement",
+   "para": 64
+  }
+ ],
+ "originals": [
+  {
+   "id": "RM-O1",
+   "text": "the objects are just anchoring points the arrows are the structure",
+   "para": 2
+  }
+ ]
+}

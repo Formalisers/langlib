@@ -1,0 +1,28 @@
+{
+ "slug": "who-proves-the-agent-is-yours",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "AY-01",
+   "lre": "each delegation hop must narrow the grant",
+   "para": 2
+  },
+  {
+   "id": "AY-02",
+   "lre": "a narrowing rule binds when a check runs",
+   "para": 2
+  },
+  {
+   "id": "AY-03",
+   "lre": "the client needs the signer of the root",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "AY-O1",
+   "text": "every grant in that story narrows the one above it and nothing was forged",
+   "para": 1
+  }
+ ]
+}

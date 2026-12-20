@@ -1,0 +1,38 @@
+{
+ "slug": "many-hands-make-heavy-work",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "MH-01",
+   "lre": "a task gains collaborators while each addition pays its maker",
+   "para": 2
+  },
+  {
+   "id": "MH-02",
+   "lre": "coordination absorbs the added work",
+   "para": 2
+  },
+  {
+   "id": "MH-03",
+   "lre": "an AI agent system grows past the size of maximum output",
+   "para": 5
+  },
+  {
+   "id": "MH-04",
+   "lre": "the cost of a collaborator falls outside the reward of the adder",
+   "para": 71
+  },
+  {
+   "id": "MH-05",
+   "lre": "a cap must count participation in decisions",
+   "para": 70
+  }
+ ],
+ "originals": [
+  {
+   "id": "MH-O1",
+   "text": "work expands so as to absorb the hands available for its completion",
+   "para": 3
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "when-the-document-leaves-the-factory",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "DL-01",
+   "lre": "a document is the interface between two control loops",
+   "para": 52
+  },
+  {
+   "id": "DL-02",
+   "lre": "verification changes owner at the door",
+   "para": 2
+  },
+  {
+   "id": "DL-03",
+   "lre": "a lineage record counts only if the recorded check can fail",
+   "para": 44
+  },
+  {
+   "id": "DL-04",
+   "lre": "the receiver cannot see inside the sender",
+   "para": 52
+  }
+ ],
+ "originals": [
+  {
+   "id": "DL-O1",
+   "text": "but a factory has doors and the whole point of a factory is that things leave it",
+   "para": 1
+  }
+ ]
+}

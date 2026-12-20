@@ -1,0 +1,28 @@
+{
+ "slug": "the-predictions-ledger",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "PL-01",
+   "lre": "a correct no-change bet earns nothing",
+   "para": 1
+  },
+  {
+   "id": "PL-02",
+   "lre": "the book scores against a no-change forecaster",
+   "para": 1
+  },
+  {
+   "id": "PL-03",
+   "lre": "an inertia win is not a skill",
+   "para": 0
+  }
+ ],
+ "originals": [
+  {
+   "id": "PL-O1",
+   "text": "a ledger that counts that row as a win is worse than no ledger because it turns inertia into a track record",
+   "para": 0
+  }
+ ]
+}

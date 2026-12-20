@@ -1,0 +1,28 @@
+{
+ "slug": "security-questionnaire-ai",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "SQ-01",
+   "lre": "a security questionnaire weights each question equally",
+   "para": 3
+  },
+  {
+   "id": "SQ-02",
+   "lre": "the training question outweighs the clean desk question",
+   "para": 2
+  },
+  {
+   "id": "SQ-03",
+   "lre": "an AI provider can train on customer data",
+   "para": 43
+  }
+ ],
+ "originals": [
+  {
+   "id": "SQ-O1",
+   "text": "the questionnaire treated them identically",
+   "para": 3
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "the-proof-passed-the-wrong-thing-ran",
+ "readMode": "full",
+ "claims": [
+  {
+   "id": "PP-01",
+   "lre": "the word verified names a link",
+   "para": 1
+  },
+  {
+   "id": "PP-02",
+   "lre": "a proof about a policy never covers the deployed code",
+   "para": 9,
+   "drafted": "a proof about a policy does not cover the deployed code"
+  },
+  {
+   "id": "PP-03",
+   "lre": "a system is verified only if every link has evidence for the deployed digest",
+   "para": 1
+  },
+  {
+   "id": "PP-04",
+   "lre": "an agent obeys the policy only if the adapter refines the policy",
+   "para": 11
+  },
+  {
+   "id": "PP-05",
+   "lre": "the adapter refines the policy only if the adapter asks the policy about each effect",
+   "para": 11
+  },
+  {
+   "id": "PP-06",
+   "lre": "the adapter must ask the policy about each effect",
+   "para": 13
+  },
+  {
+   "id": "PP-07",
+   "lre": "a deployment must refuse each unlisted tool",
+   "para": 14
+  },
+  {
+   "id": "PP-08",
+   "lre": "the kernel does not see the tool",
+   "para": 14
+  },
+  {
+   "id": "PP-09",
+   "lre": "a theorem about a table is not a theorem about a tool",
+   "para": 14
+  },
+  {
+   "id": "PP-10",
+   "lre": "one open link refuses the release",
+   "para": 42
+  },
+  {
+   "id": "PP-11",
+   "lre": "a green theorem can hide a red manifest",
+   "para": 27
+  },
+  {
+   "id": "PP-12",
+   "lre": "a differential test is evidence about the range of its generator",
+   "para": 21
+  },
+  {
+   "id": "PP-13",
+   "lre": "a human veto stays outside the check",
+   "para": 43
+  },
+  {
+   "id": "PP-14",
+   "lre": "the shim layer contains eleven of the sixteen bugs in the Fonseca study",
+   "para": 18
+  }
+ ],
+ "originals": [
+  {
+   "id": "PP-O1",
+   "text": "verified names a link not a system",
+   "para": 1
+  },
+  {
+   "id": "PP-O2",
+   "text": "the theorems stayed true",
+   "para": 0
+  },
+  {
+   "id": "PP-O3",
+   "text": "one open link refuses the release whatever the percentage",
+   "para": 42
+  }
+ ]
+}

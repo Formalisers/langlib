@@ -1,0 +1,33 @@
+{
+ "slug": "the-soul-and-the-hands",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "SO-01",
+   "lre": "AI safety needs a bound on the hands",
+   "para": 0
+  },
+  {
+   "id": "SO-02",
+   "lre": "a stated value does not constrain an action",
+   "para": 101
+  },
+  {
+   "id": "SO-03",
+   "lre": "a person can prove a capability bound",
+   "para": 101
+  },
+  {
+   "id": "SO-04",
+   "lre": "certain actions are impossible within certain architectures",
+   "para": 101
+  }
+ ],
+ "originals": [
+  {
+   "id": "SO-O1",
+   "text": "that s worth having",
+   "para": 101
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "impossibility-results-thermodynamics",
+ "readMode": "digest",
+ "claims": [
+  {
+   "id": "IR-01",
+   "lre": "an impossibility result excludes a class of designs",
+   "para": 3
+  },
+  {
+   "id": "IR-02",
+   "lre": "the O-1A criteria reduce to type checking",
+   "para": 1
+  },
+  {
+   "id": "IR-03",
+   "lre": "section 25 contains conflicting fairness properties",
+   "para": 2
+  },
+  {
+   "id": "IR-04",
+   "lre": "a person can formalise a process property",
+   "para": 3
+  }
+ ],
+ "originals": [
+  {
+   "id": "IR-O1",
+   "text": "this is the synthesis of what I found",
+   "para": 0
+  }
+ ]
+}
