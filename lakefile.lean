@@ -10,4 +10,4 @@ require «lean-lex» from git "https://github.com/Formalisers/lean-lex.git" @ "f
 
 @[default_target]
 lean_lib «LangLib» where
-  roots := #[`LangLib, `LangLib.Core, `LangLib.WindTunnel, `LangLib.Lexicon, `LangLib.Prose, `LangLib.Discourse, `LangLib.Article, `LangLib.Blog, `LangLib.Folio]
+  roots := #[`LangLib, `LangLib.Core, `LangLib.WindTunnel, `LangLib.Lexicon, `LangLib.Prose, `LangLib.Discourse, `LangLib.Article, `LangLib.Legal, `LangLib.Blog, `LangLib.Folio]
