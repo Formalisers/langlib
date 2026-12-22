@@ -1,5 +1,5 @@
 {
- "_comment": "Summary derivation, themes, top level and aphorisms (values). Steps are checked and proved sound in LangLib/Blog/Summary.lean; the per-essay level is computed by blog/gen.py into blog/summary-tree.json. Theme and top selection, and the choice of aphorisms, are editorial judgement: only 'derived' items are claimed as entailed.",
+ "_comment": "Summary derivation, themes, top level and aphorisms (values). Steps are checked and proved sound in Formalisers/LangLib/Blog/Summary.lean; the per-essay level is computed by blog/gen.py into blog/summary-tree.json. Theme and top selection, and the choice of aphorisms, are editorial judgement: only 'derived' items are claimed as entailed.",
  "steps": [
   {
    "id": "S-01",

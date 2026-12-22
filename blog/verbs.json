@@ -1,5 +1,5 @@
 {
- "_comment": "Blog verbs (category: blog). Kept out of LangLib.Lexicon.verbs so the main parser's kernel cost does not grow (28/11/2026: 133 extra verbs made each kernel verb lookup about 2x slower and pushed the article_ok check past 8 GB). blog/gen.py writes them into the generated parser copy blog/gen/LangLibBlog, as coverage/run.py does for corpus verbs.",
+ "_comment": "Blog verbs (category: blog). Kept out of Formalisers.LangLib.Lexicon.verbs so the main parser's kernel cost does not grow (28/11/2026: 133 extra verbs made each kernel verb lookup about 2x slower and pushed the article_ok check past 8 GB). blog/gen.py writes them into the generated parser copy blog/gen/Formalisers.LangLibBlog, as coverage/run.py does for corpus verbs.",
  "pilot": [
   "accepts",
   "verify",

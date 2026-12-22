@@ -1,5 +1,5 @@
 {"slug": "lean-ready-english-in-lean-ready-english", "readMode": "full",
- "note": "The whole page is already Lean-ready English: its 81 sentences are LangLib.Article, checked by article_ok. These claims are Article sentences with the lead connective removed.",
+ "note": "The whole page is already Lean-ready English: its 81 sentences are Formalisers.LangLib.Article, checked by article_ok. These claims are Article sentences with the lead connective removed.",
  "claims": [
   {"id": "ART-01", "lre": "a language model reads a rule", "para": 9},
   {"id": "ART-02", "lre": "a wrong guess becomes a precise mistake", "para": 11},

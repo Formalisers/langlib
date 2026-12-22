@@ -28,8 +28,8 @@ jobs:
       - name: Build (all proofs kernel-checked; one heavy module at a time)
         run: |
           mkdir -p blog/.eval
-          lake build LangLib.Lexicon LangLib.Core LangLib.WindTunnel LangLib.Folio
+          lake build Formalisers.LangLib.Lexicon Formalisers.LangLib.Core Formalisers.LangLib.WindTunnel Formalisers.LangLib.Folio
           bash blog/build_seq.sh
           lake build
       - name: Trusted base (no sorry, native_decide, axiom; comment and string aware)
-        run: python3 scripts/check_trusted_base.py LangLib LangLib.lean lakefile.lean
+        run: python3 scripts/check_trusted_base.py Formalisers lakefile.lean

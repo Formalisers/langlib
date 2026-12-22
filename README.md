@@ -13,7 +13,7 @@ is rejected with a reason rather than guessed.
 | Term | Meaning |
 |---|---|
 | Lean-ready English | A controlled subset of English in which every accepted sentence maps to exactly one IR value. |
-| Semantic IR | The typed tree (`LangLib.IR`) recording what a sentence means. English and Lean are views of it. |
+| Semantic IR | The typed tree (`Formalisers.LangLib.IR`) recording what a sentence means. English and Lean are views of it. |
 | Canonical English | The single rendering `render` produces for an IR value. |
 | Round-trip fidelity | `parse (render a) = .ok a` for every `a` (theorem `parse_render`). |
 
@@ -21,13 +21,13 @@ is rejected with a reason rather than guessed.
 
 | Module | What |
 |---|---|
-| `LangLib/Core.lean` | First slice: sufficient / necessary / iff conditions, permission, `never`; round-trip theorem; reuses `LeanLex.DefKind`. |
-| `LangLib/WindTunnel.lean` | Worked example: three wordings of a residence-days rule shown to mean different things. |
-| `LangLib/Lexicon.lean`, `LangLib/Prose.lean` | The prose grammar (clauses, quantifiers, obligation, connectives) with a general round-trip proof. |
-| `LangLib/Discourse.lean` | The narrative layer: leads, joiners, named referents, and an acyclic support graph. |
-| `LangLib/Article.lean` | A companion article written entirely in Lean-ready English, checked by `decide +kernel`. |
-| `LangLib/Blog/` | Claims of a series of published essays restated in Lean-ready English, with summary rules proved sound (`Blog.Algebra.apply_sound`, `chainOk_sound`). Values live in `blog/`; `blog/gen.py` regenerates the modules (see `blog/README.md`). |
-| `LangLib/Folio.lean` | Links from defined terms to FOLIO (Federated Open Legal Information Ontology) identifiers, as SKOS `relatedMatch` / `exactMatch`, with an exact match guarded by a recorded check. |
+| `Formalisers/LangLib/Core.lean` | First slice: sufficient / necessary / iff conditions, permission, `never`; round-trip theorem; reuses `Formalisers.LeanLex.DefKind`. |
+| `Formalisers/LangLib/WindTunnel.lean` | Worked example: three wordings of a residence-days rule shown to mean different things. |
+| `Formalisers/LangLib/Lexicon.lean`, `Formalisers/LangLib/Prose.lean` | The prose grammar (clauses, quantifiers, obligation, connectives) with a general round-trip proof. |
+| `Formalisers/LangLib/Discourse.lean` | The narrative layer: leads, joiners, named referents, and an acyclic support graph. |
+| `Formalisers/LangLib/Article.lean` | A companion article written entirely in Lean-ready English, checked by `decide +kernel`. |
+| `Formalisers/LangLib/Blog/` | Claims of a series of published essays restated in Lean-ready English, with summary rules proved sound (`Blog.Algebra.apply_sound`, `chainOk_sound`). Values live in `blog/`; `blog/gen.py` regenerates the modules (see `blog/README.md`). |
+| `Formalisers/LangLib/Folio.lean` | Links from defined terms to FOLIO (Federated Open Legal Information Ontology) identifiers, as SKOS `relatedMatch` / `exactMatch`, with an exact match guarded by a recorded check. |
 
 Axioms used: `propext`, `Classical.choice`, `Quot.sound` only. No `sorry`, no `native_decide`.
 
@@ -41,6 +41,31 @@ LangLib depends on [LeanLex](https://github.com/Formalisers/lean-lex), the lexic
 git clone https://github.com/Formalisers/langlib.git
 cd langlib && lake build
 ```
+
+## Use
+
+```lean
+-- lakefile.lean
+require «formalisers-langlib» from git "https://github.com/Formalisers/langlib.git" @ "<commit>"
+
+-- a Lean file
+import Formalisers.LangLib.Legal
+open Formalisers.LangLib.Legal
+```
+
+## Module names
+
+Modules and namespaces live under `Formalisers.LangLib`, and the Lake package is `formalisers-langlib`. Other public Lean projects already use the package name `langlib` with the root module `Langlib`, which is the same directory as `LangLib` on case-insensitive filesystems; the prefix lets a project depend on both without a clash. The repository and the name LangLib are unchanged.
+
+| Old | New |
+|-----|-----|
+| `require «langlib» from git ...` | `require «formalisers-langlib» from git ...` |
+| `import LangLib`, `import LangLib.Legal` | `import Formalisers.LangLib`, `import Formalisers.LangLib.Legal` |
+| `open LangLib`, `LangLib.Legal.render` | `open Formalisers.LangLib`, `Formalisers.LangLib.Legal.render` |
+| `LangLibBlog.Prose` (blog parser copy) | `Formalisers.LangLibBlog.Prose` |
+| dependency `require «lean-lex»`, `import LeanLex` | `require «formalisers-lean-lex»`, `import Formalisers.LeanLex` |
+
+## Build notes
 
 A full build is kernel-heavy (the article and blog checks dominate); expect
 several minutes and a few GB of memory. `blog/build_seq.sh` builds the blog
