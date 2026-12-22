@@ -21,13 +21,13 @@ is rejected with a reason rather than guessed.
 
 | Module | What |
 |---|---|
-| `Formalisers/LangLib/Core.lean` | First slice: sufficient / necessary / iff conditions, permission, `never`; round-trip theorem; reuses `Formalisers.LeanLex.DefKind`. |
-| `Formalisers/LangLib/WindTunnel.lean` | Worked example: three wordings of a residence-days rule shown to mean different things. |
-| `Formalisers/LangLib/Lexicon.lean`, `Formalisers/LangLib/Prose.lean` | The prose grammar (clauses, quantifiers, obligation, connectives) with a general round-trip proof. |
-| `Formalisers/LangLib/Discourse.lean` | The narrative layer: leads, joiners, named referents, and an acyclic support graph. |
-| `Formalisers/LangLib/Article.lean` | A companion article written entirely in Lean-ready English, checked by `decide +kernel`. |
-| `Formalisers/LangLib/Blog/` | Claims of a series of published essays restated in Lean-ready English, with summary rules proved sound (`Blog.Algebra.apply_sound`, `chainOk_sound`). Values live in `blog/`; `blog/gen.py` regenerates the modules (see `blog/README.md`). |
-| `Formalisers/LangLib/Folio.lean` | Links from defined terms to FOLIO (Federated Open Legal Information Ontology) identifiers, as SKOS `relatedMatch` / `exactMatch`, with an exact match guarded by a recorded check. |
+| `FormalisersLangLib/Core.lean` | First slice: sufficient / necessary / iff conditions, permission, `never`; round-trip theorem; reuses `Formalisers.LeanLex.DefKind`. |
+| `FormalisersLangLib/WindTunnel.lean` | Worked example: three wordings of a residence-days rule shown to mean different things. |
+| `FormalisersLangLib/Lexicon.lean`, `FormalisersLangLib/Prose.lean` | The prose grammar (clauses, quantifiers, obligation, connectives) with a general round-trip proof. |
+| `FormalisersLangLib/Discourse.lean` | The narrative layer: leads, joiners, named referents, and an acyclic support graph. |
+| `FormalisersLangLib/Article.lean` | A companion article written entirely in Lean-ready English, checked by `decide +kernel`. |
+| `FormalisersLangLib/Blog/` | Claims of a series of published essays restated in Lean-ready English, with summary rules proved sound (`Blog.Algebra.apply_sound`, `chainOk_sound`). Values live in `blog/`; `blog/gen.py` regenerates the modules (see `blog/README.md`). |
+| `FormalisersLangLib/Folio.lean` | Links from defined terms to FOLIO (Federated Open Legal Information Ontology) identifiers, as SKOS `relatedMatch` / `exactMatch`, with an exact match guarded by a recorded check. |
 
 Axioms used: `propext`, `Classical.choice`, `Quot.sound` only. No `sorry`, no `native_decide`.
 
@@ -49,21 +49,21 @@ cd langlib && lake build
 require «formalisers-langlib» from git "https://github.com/Formalisers/langlib.git" @ "<commit>"
 
 -- a Lean file
-import Formalisers.LangLib.Legal
+import FormalisersLangLib.Legal
 open Formalisers.LangLib.Legal
 ```
 
 ## Module names
 
-Modules and namespaces live under `Formalisers.LangLib`, and the Lake package is `formalisers-langlib`. Other public Lean projects already use the package name `langlib` with the root module `Langlib`, which is the same directory as `LangLib` on case-insensitive filesystems; the prefix lets a project depend on both without a clash. The repository and the name LangLib are unchanged.
+Modules live under the root `FormalisersLangLib`, declarations in the namespace `Formalisers.LangLib`, and the Lake package is `formalisers-langlib`. Other public Lean projects already use the package name `langlib` with the root module `Langlib`, which is the same directory as `LangLib` on case-insensitive filesystems; the new names let a project depend on both without a clash. The module root is a single component because Lean finds a module through the first search-path entry that holds a directory named after its root, so two packages sharing a root directory (such as `Formalisers/`) would shadow each other. The repository and the name LangLib are unchanged.
 
 | Old | New |
 |-----|-----|
 | `require «langlib» from git ...` | `require «formalisers-langlib» from git ...` |
-| `import LangLib`, `import LangLib.Legal` | `import Formalisers.LangLib`, `import Formalisers.LangLib.Legal` |
+| `import LangLib`, `import LangLib.Legal` | `import FormalisersLangLib`, `import FormalisersLangLib.Legal` |
 | `open LangLib`, `LangLib.Legal.render` | `open Formalisers.LangLib`, `Formalisers.LangLib.Legal.render` |
 | `LangLibBlog.Prose` (blog parser copy) | `Formalisers.LangLibBlog.Prose` |
-| dependency `require «lean-lex»`, `import LeanLex` | `require «formalisers-lean-lex»`, `import Formalisers.LeanLex` |
+| dependency `require «lean-lex»`, `import LeanLex` | `require «formalisers-lean-lex»`, `import FormalisersLeanLex` |
 
 ## Build notes
 

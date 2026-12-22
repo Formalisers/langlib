@@ -1,7 +1,7 @@
 """Strip proofs from the generated parser copy (used by blog/gen.py).
 
-The copy (Formalisers/LangLib/Blog/Parser/Prose.lean) differs from Formalisers/LangLib/Prose.lean only in its verb
-list. Its round-trip and segmentation theorems are proved on Formalisers/LangLib/Prose.lean, for every verb
+The copy (FormalisersLangLib/Blog/Parser/Prose.lean) differs from FormalisersLangLib/Prose.lean only in its verb
+list. Its round-trip and segmentation theorems are proved on FormalisersLangLib/Prose.lean, for every verb
 list satisfying the disjointness facts, which the copy re-checks by decide (`verbs_disjoint_grammar`
 is kept). Re-elaborating the general proofs for the copy cost more than 5 minutes and 2 GB on the
 the build machine (28/11/2026), so the copy keeps definitions, instances, and the theorems that definitions
